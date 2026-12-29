@@ -1,0 +1,211 @@
+Universal Concord release index
+ Dec 14, 2026 · Ten Fiveeleven
+
+The newest release is v1.2, saved Dec 8, 2026 in the Universal_Concord_P2P_Release_v1.2
+folder. It holds a zip, a checksum list and all seven files that list names. Everything else in
+Drive is posters, earlier drafts or the Dec 13 review, which advised holding the launch.
+
+
+Release v1.2 (Dec 8)
+
+ File                                         Subfolder            What it covers              Size
+
+ Universal_Concord_P2P_Release_v1.2.zip       top level            The whole release           51
+                                                                   packed in one file          KB
+
+ SHA256SUMS.txt                               top level            Checksum list for the       1 KB
+                                                                   seven files below
+
+ Unified Political Charter v1.2               charters             The charter: a four-        17
+                                                                   choice ballot (Yes, No,     KB
+                                                                   Mu, Present) with
+                                                                   60% turnout and 50%
+                                                                   judgment gates,
+                                                                   dividends, demurrage,
+                                                                   panels of 11 or more
+                                                                   chosen by lot, land
+                                                                   trust housing
+
+ Statutory legal instrument v1.2              legal                Statute-style wording       19
+                                                                   tying the charter to        KB
+                                                                   existing law, with a list
+                                                                   of reforms not yet
+                                                                   enacted, such as a
+                                                                   land value tax
+
+ Human-First Protocol framework v1.2          legal                Short legal and             7 KB
+                                                                   blockchain framework
+                                                                   for the universal
+                                                                   baselines
+
+ Backtest and legal audit                     math_and_backtests   Retention, panel            23
+                                                                   capture odds and            KB
+                                                                   housing pathway
+                                                                   figures, plus the legal
+                                                                   audit
+
+
+
+
+                                                                                                      1/5
+ File                                              Subfolder    What it covers           Size
+
+ universal_concord_ledger_backtest.py              code         Ledger simulation over   29
+                                                                300 epochs, standard     KB
+                                                                library only
+
+ universal_concord_legal_compliance_validator.py   code         Script that checks the   12
+                                                                protocol's rules         KB
+                                                                against its legal
+                                                                requirements
+
+ universal_concord_protocol_reference.py           code         Reference protocol:      20
+                                                                claims, nullifiers,      KB
+                                                                parcel reallocation
+                                                                after three low
+                                                                epochs, three council
+                                                                co-signatures by
+                                                                default
+
+
+All seven names in the checksum list match a file in the folder. I could not recompute the
+checksums of the loose copies, because Drive does not show one. The Dec 13 review
+found the manifest inside the zip matches all seven. None of the release scripts were run.
+
+
+
+
+                                                                                                2/5
+Posters and graphics
+
+ Item                                   Date   What it is
+
+ Master Infographic Outreach Poster     Dec    Outreach poster. It repeats a 96.3%
+ (PDF)                                  8      retention figure that the v1.2 release does
+                                               not contain.
+
+ Banksy x Hirst Gallery Dorm Poster     Dec    Dorm poster, same text as the copy in the
+ (PDF)                                  9      review zip. It prints the 96.3% figure and
+                                               housing promises the review found
+                                               unsupported.
+
+ Master Infographic Diagram (JPG)       Dec    The infographic as one image.
+                                        8
+
+ CMYK print notes (Google Doc)          Dec    Notes and images for a flat CMYK print of
+                                        9      the v1.2 poster: bleed, crop marks, four
+                                               colour plates at 175 lines per inch. This is the
+                                               Dec 9 print version; no print-ready PDF or
+                                               TIFF is in Drive.
+
+
+
+
+Older versions and working drafts
+All of these were made on Dec 8, before the release folder.
+
+
+ Item                                           Made          What it is
+
+ Political Charter & Human-First Protocol       morning       First charter draft, with
+                                                              images
+
+ Human-First Protocol framework                 morning       First framework draft
+
+ First-Principles Mathematical model            morning       Formal model of the ballot and
+                                                              economics
+
+ Infographic Specification & Protocol Codex     morning       Spec behind the infographic,
+                                                              with images
+
+ Historical Back-Test & Game-Theoretic model    morning       Retention path and housing
+                                                              table
+
+
+
+
+                                                                                                  3/5
+ Item                                            Made        What it is
+
+ Power to the Public (PDF)                       morning     Charter and protocol under
+                                                             the project's earlier name; not
+                                                             read
+
+ universal_concord_protocol_reference.py         morning     Same name and size as the
+ (top level)                                                 release copy, so most likely a
+                                                             duplicate
+
+ Political Charter, redraft                      afternoon   Text-only redraft of the
+                                                             charter
+
+ Mathematical model, redraft                     afternoon   Text-only redraft
+
+ Back-Test, redraft                              afternoon   Text-only redraft
+
+ Human-First framework, redraft                  afternoon   Text-only redraft
+
+ Concord x Guild synthesis                       evening     Audit merging the Guild of
+                                                             Karma Kards rules into
+                                                             Concord: ranked choice, odd
+                                                             panels of 11 or more, a 60%
+                                                             double gate
+
+ Unified Political Charter v1.0                  evening     Version 1.0 of the release
+                                                             charter
+
+ Updated X Premium Launch Post                   evening     Launch post. A different
+                                                             edition from the one in the
+                                                             review zip, with a different
+                                                             ballot rule.
+
+ Write everything to disc                        evening     Combined Concord, Woven
+                                                             Ledger and Guild reference
+                                                             code
+
+
+
+
+Review files (Dec 13)
+
+ Item                               What it is
+
+ Dot's review                       The nine objections to the v1.2 launch
+
+
+
+
+                                                                                               4/5
+ Item                                 What it is
+
+ UC12_Originals_REVIEW_ONLY.zip       The copies the review used: the release zip,
+                                      posters, two infographic images and the Warhol
+                                      Pirate Radio launch post. One graphic in it prints
+                                      payment details, so keep it out of anything shared.
+
+ Claude's reply                       Finding that all nine objections hold up, with the
+                                      advice to hold the launch
+
+
+
+
+Gaps
+   The loose release files' checksums were not recomputed; only their names were
+   matched.
+   No print-ready CMYK file exists, only the Doc describing one.
+   The Warhol poster and the Warhol Pirate Radio launch post exist only inside the
+   review zip.
+   Two launch post editions carry different ballot rules.
+   The posters and launch post use a 96.3% retention figure and housing promises the
+   v1.2 release does not back.
+   The top-level protocol script is most likely a duplicate of the release copy.
+
+Not part of Concord, though they turned up in the search: the Guild of Karma Kards
+Founding Charter v0.4 sections (April 2026) and the checksum files in the AQP folders.
+
+Source: your Google Drive, read Dec 14, 2026, and the Dec 13 review notes.
+
+
+
+
+                                                                                            5/5
+

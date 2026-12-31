@@ -1,6 +1,6 @@
 # Universal Concord release index
 
-Dec 14, 2026 · @Ten Fiveeleven
+Dec 14, 2026 · Joshua Endsley Klein
 
 The newest release is v1.2, saved Dec 8, 2026 in the [Universal\_Concord\_P2P\_Release\_v1.2 folder](https://drive.google.com/drive/folders/1naHWyxHau4nLlPDO997kvMGnYwr5MPAe). It holds a zip, a checksum list and all seven files that list names. Everything else in Drive is posters, earlier drafts or the Dec 13 review, which advised holding the launch.
 

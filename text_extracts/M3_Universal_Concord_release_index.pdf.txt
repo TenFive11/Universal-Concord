@@ -1,5 +1,5 @@
 Universal Concord release index
- Dec 14, 2026 · Ten Fiveeleven
+ Dec 14, 2026 · Joshua Endsley Klein
 
 The newest release is v1.2, saved Dec 8, 2026 in the Universal_Concord_P2P_Release_v1.2
 folder. It holds a zip, a checksum list and all seven files that list names. Everything else in

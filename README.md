@@ -2,6 +2,14 @@
 
 **Author:** Joshua Endsley Klein (ORCID 0009-0005-3361-6930)
 
+## Thunk Cloud hosted service and licenses
+
+Hosted service from **Triple Dog Dare LLC DBA Thunk**:
+
+- **Thunk Concord Validator Cloud** — Validation against Universal Concord rules, with sealed receipts. [Open the hosted service](https://thunk-concord.pages.dev/) · [Buy a license](https://thunk-concord.pages.dev/license)
+
+Hosted subscriptions are coming soon. Commercial licenses can be purchased now.
+
 ## What it is
 
 The Universal Concord is Joshua Endsley Klein's political charter and Human-First Protocol for peer-to-peer self-governance. This archive holds v1.3: the charter, the statutory instrument, the framework overview, the backtest and audit, the launch post, the README, the reference Python validators and backtest, the v1.2 reference files, and the release materials.
@@ -77,7 +85,7 @@ The PayPal pay links above are the way to buy. Buyers must enter their legal com
 
 At checkout, enter your legal company name and name the repository (Universal-Concord) in the memo.
 
-For yearly maintenance fees and yearly revenue royalties, a PayPal invoice is issued automatically by **Triple Dog Dare LLC DBA Thunk.** Licensing and payment are fully automated, with no negotiation and no calls.
+Annual maintenance can be purchased through the [maintenance options](https://thunk-concord.pages.dev/license), or requested by emailing joshua.endsley.klein@gmail.com for a manual invoice. Yearly revenue royalties are invoiced manually by **Triple Dog Dare LLC DBA Thunk**.
 
 **Enterprise Annual Maintenance ($20,000 USD / year):** [Pay Enterprise maintenance](https://www.paypal.com/ncp/payment/PLB-2V3ZFP88897E). **Commercial Annual Maintenance ($8,000 USD / year):** contact [joshua.endsley.klein@gmail.com](mailto:joshua.endsley.klein@gmail.com). Yearly revenue royalties are invoiced by PayPal.
 
